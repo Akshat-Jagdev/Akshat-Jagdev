@@ -1,6 +1,6 @@
 ### Hi, I'm Akshat Jagdev 👋
 
-Graduate software and IoT engineer. I build backends, apps and connected systems, and I design circuit boards. Software intern at SAIL Bhilai Steel Plant, 2024.
+Graduate Computer Science Engineer. I build backends, apps and connected systems, and I design circuit boards. Software intern at SAIL Bhilai Steel Plant, 2024.
 
 - 🎓 B.Tech Computer Science, VIT Bhopal (2026)
 - 🔭 Currently: bench bring-up on my [4-board aquarium LED driver panel](https://github.com/Akshat-Jagdev/aquarium-led-driver) — 24 V, AL8860 constant-current channels, ESP32-C3 PWM firmware

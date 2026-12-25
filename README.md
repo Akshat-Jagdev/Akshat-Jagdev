@@ -9,7 +9,7 @@ Graduate Computer Science Engineer. I build backends, apps and connected systems
 
 **Stack**
 
-`Java` `Spring Boot` `JavaScript` `Node.js` `Express` `React` `SQL` `REST` `MQTT` `ESP32` `Arduino` `KiCad` `PCB design` `Docker` `Git`
+`Java` `JavaScript` `Node.js` `Express` `React` `SQL` `REST` `MQTT` `ESP32` `Arduino` `KiCad` `PCB design` `Docker` `Git`
 
 **Featured work**
 
